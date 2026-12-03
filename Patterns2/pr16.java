@@ -1,5 +1,4 @@
-package Patterns2;
-// Hollow Rohmbus Pattern
+// Hollow Rhombus Pattern
 public class pr16 {
 
     public static void main(String[] args) {
