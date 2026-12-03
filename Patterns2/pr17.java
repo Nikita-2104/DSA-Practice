@@ -1,4 +1,3 @@
-package Patterns2;
 // Palindromic NumericPattern
 public class pr17 {
 
