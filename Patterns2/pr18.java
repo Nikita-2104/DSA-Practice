@@ -1,4 +1,4 @@
-package Patterns2;
+// Butterfly Pattern
 public class pr18 {
     public static void main(String[]args){
         int n = 4;
