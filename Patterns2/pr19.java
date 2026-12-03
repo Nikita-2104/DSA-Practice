@@ -1,4 +1,3 @@
-package Patterns2;
 // Pattern to print Rhombus
 // Spaces = (n-i)
 //     *****
