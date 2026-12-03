@@ -1,3 +1,4 @@
+// Palindromic Numeric Pattern
 public class pr21 {
       public static void main(String[] args){
             int n = 5;
