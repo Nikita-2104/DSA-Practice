@@ -1,4 +1,4 @@
-// Pattern for numeric Pyramids
+// Numeric Pyramids Pattern
 public class pr20 {
     public static void main(String[]args){
         int number = 4;
