@@ -1,4 +1,3 @@
-package Patterns2;
 // Hollow Butterfly
 public class pr15 {
     public static void main(String[] args) {
