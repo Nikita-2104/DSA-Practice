@@ -34,3 +34,10 @@ public class pr23 {
         }
     }
 }
+
+
+
+
+// concentric square number pattern
+// X star Pattern
+// Hourglass Pattern
