@@ -1,3 +1,4 @@
+// Code To Print your name using function
 import java.util.*;
 public class pr1 {
     public static void printMyname(String name) {
