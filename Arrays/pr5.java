@@ -1,3 +1,4 @@
+// Linear search example
 import java.util.*;
 public class pr5 {
     public static void main(String[]args){
