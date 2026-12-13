@@ -16,7 +16,6 @@
 //     }
 // }
 
-
 // Code to Reverse an array
 // import java.util.*;
 // public class pr4 {
@@ -43,7 +42,6 @@
 //         }
 //     }
 // }
-
 
 // Count Odd and Even numbers
 import java.util.*;
